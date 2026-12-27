@@ -1,0 +1,140 @@
+{
+  "pkg": "tiny-editor",
+  "globalName": "TinyEditor",
+  "shape": "storybook",
+  "buildCmd": "node .design-sync/lib/build.mjs",
+  "entry": ".design-sync/.cache/pkg/index.js",
+  "cssEntry": "styles.css",
+  "tsconfig": "../../../tsconfig.app.json",
+  "storybookConfigDir": ".storybook",
+  "storybookStatic": ".design-sync/sb-reference",
+  "storyImports": {
+    "shim": [
+      "/src/components/ui/",
+      "/src/hooks/",
+      "/node_modules/sonner/",
+      "/node_modules/recharts/",
+      "/node_modules/@phosphor-icons/"
+    ]
+  },
+  "titleMap": {
+    "Chart": "ChartContainer",
+    "Direction": "DirectionProvider",
+    "Resizable": "ResizablePanelGroup",
+    "Sonner": "Toaster"
+  },
+  "overrides": {
+    "Accordion": {
+      "cardMode": "column"
+    },
+    "Alert": {
+      "cardMode": "column"
+    },
+    "Bubble": {
+      "cardMode": "column"
+    },
+    "Card": {
+      "cardMode": "column"
+    },
+    "Carousel": {
+      "cardMode": "column"
+    },
+    "ChartContainer": {
+      "cardMode": "column"
+    },
+    "CodeBlock": {
+      "cardMode": "column"
+    },
+    "Field": {
+      "cardMode": "column"
+    },
+    "InputGroup": {
+      "cardMode": "column"
+    },
+    "Item": {
+      "cardMode": "column"
+    },
+    "Marker": {
+      "cardMode": "column"
+    },
+    "Message": {
+      "cardMode": "column"
+    },
+    "Questionnaire": {
+      "cardMode": "column"
+    },
+    "ResizablePanelGroup": {
+      "cardMode": "column"
+    },
+    "Table": {
+      "cardMode": "column"
+    },
+    "Tabs": {
+      "cardMode": "column"
+    },
+    "Trace": {
+      "cardMode": "column"
+    },
+    "Calendar": {
+      "cardMode": "column"
+    },
+    "AlertDialog": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "Command": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "ContextMenu": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "Dialog": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "Drawer": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "DropdownMenu": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "Popover": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "Select": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "Sheet": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "Toaster": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "Tooltip": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "Combobox": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "Sidebar": {
+      "cardMode": "single",
+      "primaryStory": "Default"
+    },
+    "HoverCard": {
+      "cardMode": "single",
+      "primaryStory": "Open"
+    }
+  },
+  "guidelinesGlob": [],
+  "readmeHeader": ".design-sync/conventions.md"
+}
